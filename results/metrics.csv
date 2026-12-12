@@ -1,0 +1,6 @@
+model,accuracy_mean,accuracy_std,balanced_accuracy_mean,balanced_accuracy_std,f1_macro_mean,f1_macro_std
+logistic_regression,0.673,0.101,0.68,0.106,0.669,0.106
+svm_rbf,0.664,0.098,0.663,0.114,0.666,0.113
+gradient_boosting,0.687,0.103,0.658,0.126,0.649,0.131
+knn,0.67,0.098,0.639,0.121,0.638,0.125
+random_forest,0.672,0.092,0.628,0.109,0.633,0.116

@@ -1,0 +1,20 @@
+run 2026-12-11T09:35:44 file=rockburst_liang2020.csv n=91
+
+class counts: {'None': 34, 'Moderate': 25, 'Slight': 21, 'Intense': 11}
+
+              model  accuracy_mean  accuracy_std  balanced_accuracy_mean  balanced_accuracy_std  f1_macro_mean  f1_macro_std
+logistic_regression          0.673         0.101                   0.680                  0.106          0.669         0.106
+            svm_rbf          0.664         0.098                   0.663                  0.114          0.666         0.113
+  gradient_boosting          0.687         0.103                   0.658                  0.126          0.649         0.131
+                knn          0.670         0.098                   0.639                  0.121          0.638         0.125
+      random_forest          0.672         0.092                   0.628                  0.109          0.633         0.116
+
+best model by macro-F1: logistic_regression
+importance:
+Cumulative events                 0.136
+log cumulative apparent volume    0.132
+log cumulative energy             0.129
+log energy rate                   0.089
+log apparent-volume rate          0.065
+Event rate                        0.017
+Incubation time                  -0.004
